@@ -1,5 +1,7 @@
 # 双人开发环境与验收
 
+> 版本 V0.1（首次显式版本编号）· 更新日期 2026-12-31 · SYNC-002
+
 开发者 A、B 分别持有独立 Windows 本地工程、GitHub 访问权限和 Codex 环境。每人必须执行下列全部步骤，记录实际版本、命令、结果和阻碍。未执行或未通过的项目保留为待验收。
 
 ## 1. Git 与工程同步
@@ -120,7 +122,7 @@ A、B 分别创建自己的验收分支，使用双方确认的公开无敏感�
 | --- | --- | --- |
 | Git、Git LFS 安装与本地配置 | 已通过 | 待验收 |
 | GitHub 读取及写入权限 | 已通过；写权限经首次 Push 验证 | 待验收 |
-| Git LFS 大型文件实际上传及下载 | 待验收 | 待验收 |
+| Git LFS 文件实际上传及下载 | 已通过 INFRA-003A 的 1 MiB 样例；更大规模待验证 | 待验收 |
 | Unity Editor 版本与基础工程同步 | 已通过 | 待验收 |
 | Codex 本地环境 | 实时联动已通过 | 待验收 |
 | Unity CLI、Agent Plugin | 实时联动已通过 | 待验收 |
@@ -128,7 +130,20 @@ A、B 分别创建自己的验收分支，使用双方确认的公开无敏感�
 | MCP 配置、Pipeline 通信 | 实时联动已通过 | 待验收 |
 | CLI、MCP 实时查询 | 实时联动已通过 | 待验收 |
 | Hierarchy、GameObject、Console | 实时联动已通过 | 待验收 |
-| 主动编译及 Play Mode | 待验收 | 待验收 |
+| 主动编译、Domain Reload 及 Play Mode | 已通过 INFRA-002A | 待验收 |
 | 独立分支、Pull Request | 待验收完整流程 | 待验收 |
 
-开发者 A 已完成 Git 与 Git LFS 本地配置、GitHub 读写、Unity 版本及基础工程同步，并通过 CLI、MCP、Pipeline、Plugin、Skills 和实时 Editor 查询验收。Git LFS 大型文件实际上传下载、主动编译、Play Mode 及完整 PR 协作仍待测试。开发者 B 必须独立完成验收并记录证据，现阶段不得假设其已完成。双人环境验收仍待完成。
+开发者 A 已完成 Git 与 Git LFS 本地配置、GitHub 读写、Unity 版本及基础工程同步，并通过 CLI、MCP、Pipeline、Plugin、Skills 和实时 Editor 查询验收。
+
+- INFRA-002A 实际观察到脚本编译、Domain Reload、Play Mode 启动及停止；程序集加载计数从 1 增为 2，运行中帧计数增加，测试结束 Console 0 Error / 0 Warning，工作区干净。
+- INFRA-003A 在独立测试分支实际上传 1 MiB 静音 WAV，经独立临时仓库和空 LFS 缓存下载，文件大小与 SHA-256 完全一致。
+- 上述记录来自已执行的验收报告，详见 [项目状态](Management/PROJECT_STATUS.md)。更大规模 LFS 资源传输以及完整双人 PR 协作仍待验证。
+
+开发者 B 必须独立完成验收并记录证据，现阶段不得假设其已完成。双人环境验收仍待完成。
+
+## 文档变更记录
+
+| 版本 | 更新日期 | 内容 |
+| --- | --- | --- |
+| INFRA-001（原未编号） | 2026-12-31 | 建立开发环境与双人独立验收规范。 |
+| V0.1 | 2026-12-31 | SYNC-002 依据 INFRA-002A 和 INFRA-003A 的实际证据纠正 A 的验收状态；B 仍待独立验收。 |
