@@ -5,6 +5,8 @@
 ## 开发前
 
 - 必须阅读本文件、[README](README.md)、[技术基线](Docs/TECH_STACK.md)、[环境验收](Docs/DEVELOPMENT_SETUP.md)、[Git 工作流](Docs/GIT_WORKFLOW.md) 及相关、已获授权访问的设计文档。
+- 双方 Codex 每次开始新任务前，必须读取最新的 AGENTS.md、[GDD](Docs/Design/GDD.md)、[TDD](Docs/Design/TDD.md)、[决策记录](Docs/Management/DECISION_LOG.md) 和 [项目状态](Docs/Management/PROJECT_STATUS.md)。先核实自己的分支及文档版本；缺失或存在差异时协调同步。
+- 已确认的设计决策须及时更新对应文档和决策记录，记录版本、更新时间及变更。AI 建议或未讨论机制不得标记为正式决定；各开发者的验收状态须依据其本人实际报告更新。
 - 确认任务范围、Git 分支和工作区状态。发现其他开发者的修改或冲突时，保留现场并协调处理。
 - 禁止擅自改变已确定的产品定位或决定未确定的游戏设计。
 - 禁止擅自修改超出当前任务范围的模块。
