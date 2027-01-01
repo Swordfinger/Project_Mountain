@@ -1,0 +1,274 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a73ed26d80949444ebb54bfc8914decd, type: 3}
+  m_Name: Rules
+  m_EditorClassIdentifier: Assembly-CSharp::DuelRules
+  hp: 100
+  st: 100
+  mp: 100
+  posture: 100
+  spirit: 16
+  mana: 7
+  poise: 12
+  delay: 1.1
+  shatter: 1.05
+  hit: 0.23
+  combo: 0.8
+  swap: 0.23
+  stop: 0.048
+  shake: 0.09
+  flash: 0.7
+  slow: 0.35
+  respawn: 4
+  stun: 1.5
+  enemyShot: 9
+  knifeRadius: 0.065
+  boltRadius: 0.16
+  moonRadius: 0.48
+  stabAngle: 68
+  daggerStab: 1.15
+  slipWindow: 0.14
+  interact: 2.45
+  arcHeight: 0.9
+  chargeCap: 2
+  chargeBonus: 0.65
+  pool: 80
+  fps: 18
+  arms:
+  - {fileID: 11400000, guid: a8ef7c4279e4d469db94ce4525fb14fd, type: 2}
+  - {fileID: 11400000, guid: f1d3435527ba04c40872ab5e90bb8563, type: 2}
+  - {fileID: 11400000, guid: 23c5b3407a73e43e39f627268013a3f8, type: 2}
+  - {fileID: 11400000, guid: d76c3fd2b7c8c4f79a72df32d65420d9, type: 2}
+  stride:
+  - {fileID: 1079973152612119794, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: 3757062934174813561, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: 5177831705596896359, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: 1074320341777547885, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: 4280539581977903681, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: 7232228859601506999, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: 8956731908502014830, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: -8118112815488324103, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: -3083058345316408056, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: 5707631194292545771, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: 6292197575909551017, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: -7825879425240197171, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: -1009386689095587818, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: 5558266384269577748, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: 1336766492031232478, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: 7995691710594535870, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: -81750310840976312, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: 5277290883606705257, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: 7060061726203441333, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: -524126453534194599, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: -1930126282516747607, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: 3084399231888715383, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: -3488533538064423907, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: -7006092551134451438, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: 8571211623294510622, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: -2580517225521214221, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: 8619414935511929047, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: 6136005894272434612, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: -9010126286370885877, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: -2795930222327918086, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: 3029873288435301940, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: 633919262208685603, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: -6063163022326618837, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: -7099403685409120570, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: -4723554000246288704, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: -175744411939785639, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: -7073793785369405042, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: -7982741380797937397, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: -3759890907443001355, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: 6794736942522597740, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: -8287783170374987295, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: 7371522138628946313, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: -1497350149053048743, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: -317765724517495221, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: -4937633290818506607, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: -9193459316857295585, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: 5985871214880693680, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: 957297451774226407, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: 3462573649680051401, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: 6175611779931838956, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: -5430035809416253589, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: 8734377278517861279, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: 8534341614887134398, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: -6992657629840390008, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: -3073863104404747030, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: -1815683943096345531, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: 4413938732525027083, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: -171650895751007737, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: 5914658964031814557, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: -8377812259856799240, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: -2466838900890456046, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: -6584332980107215713, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: 4958009106974614605, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  - {fileID: 7425012576271761658, guid: 7efbd463e0cb5483e9221386907df4b1, type: 2}
+  glove: {fileID: -6636391745761143102, guid: 7f616367d328341c4bdca3b03c19cab7, type: 2}
+  ring: {fileID: -7608668924583969127, guid: d1e179394dccc42c69172844f527925a, type: 2}
+  shard: {fileID: 2193642142185194655, guid: ee65d47639b514c2dace234d1013778d, type: 2}
+  orb: {fileID: 787733445361713181, guid: cad1b153b1e93436f95e6c22bdfd8a44, type: 2}
+  hex: {fileID: -4276031083136757809, guid: 240968fc0ff7a4e4d9b7ca73e14301c4, type: 2}
+  moon: {fileID: -4614069799565512948, guid: 4d79b4729e78f4de6ae8d1bf47f93c73, type: 2}
+  burn: {fileID: 5502164584898738522, guid: e21642b34dc3f4737888552653a95c56, type: 2}
+  rune: {fileID: 5844838546500950726, guid: 5ce29ca1f2b7e4628b9b5e9136bb463d, type: 2}
+  flake: {fileID: -8684376406441885045, guid: 621e004d7f86b4a9cb8ac32cfd6a860d, type: 2}
+  trail: {fileID: -5329286138116684911, guid: ee12a51d86c5b47f089055de5576243f, type: 2}
+  ink: {fileID: 2100000, guid: 75a050de6ebf34bd698c402e67d204fc, type: 2}
+  foes:
+  - title: "\u8BAD\u7EC3\u6728\u6869"
+    hp: 1500
+    damage: 16
+    posture: 120
+    speed: 1.45
+    range: 2.25
+    notice: 6
+    wind: 0.85
+    recovery: 1.75
+    power: 26
+    body: 1
+    slowTime: 3
+    weakDuration: 2
+    weakScale: 5
+    weakRadius: 0.19
+    onWhiff: 1
+    onStagger: 1
+    onHeavy: 1
+    onCast: 1
+    weakOffset: {x: 0.32, y: 0.9, z: 0}
+    marker: {r: 1, g: 0.19, b: 0.06, a: 1}
+  - title: "\u79FB\u52A8\u9776"
+    hp: 1500
+    damage: 16
+    posture: 120
+    speed: 2.8
+    range: 2.25
+    notice: 6
+    wind: 0.85
+    recovery: 1.75
+    power: 26
+    body: 1
+    slowTime: 3
+    weakDuration: 2
+    weakScale: 5
+    weakRadius: 0.19
+    onWhiff: 1
+    onStagger: 1
+    onHeavy: 1
+    onCast: 1
+    weakOffset: {x: 0.32, y: 0.9, z: 0}
+    marker: {r: 1, g: 0.19, b: 0.06, a: 1}
+  - title: "\u5251\u58EB"
+    hp: 540
+    damage: 16
+    posture: 120
+    speed: 1.45
+    range: 2.25
+    notice: 6
+    wind: 0.85
+    recovery: 1.75
+    power: 26
+    body: 1
+    slowTime: 3
+    weakDuration: 2
+    weakScale: 5
+    weakRadius: 0.19
+    onWhiff: 1
+    onStagger: 1
+    onHeavy: 1
+    onCast: 1
+    weakOffset: {x: 0.32, y: 0.9, z: 0}
+    marker: {r: 1, g: 0.19, b: 0.06, a: 1}
+  - title: "\u94C1\u536B"
+    hp: 980
+    damage: 16
+    posture: 320
+    speed: 1.45
+    range: 2.25
+    notice: 6
+    wind: 0.85
+    recovery: 1.75
+    power: 48
+    body: 1
+    slowTime: 3
+    weakDuration: 2
+    weakScale: 5
+    weakRadius: 0.19
+    onWhiff: 1
+    onStagger: 1
+    onHeavy: 1
+    onCast: 1
+    weakOffset: {x: 0.32, y: 0.9, z: 0}
+    marker: {r: 1, g: 0.19, b: 0.06, a: 1}
+  - title: "\u7834\u7EFD\u65A5\u5019"
+    hp: 540
+    damage: 16
+    posture: 120
+    speed: 1.45
+    range: 2.25
+    notice: 6
+    wind: 0.85
+    recovery: 1.75
+    power: 26
+    body: 1
+    slowTime: 3
+    weakDuration: 3.5
+    weakScale: 5
+    weakRadius: 0.19
+    onWhiff: 1
+    onStagger: 1
+    onHeavy: 1
+    onCast: 1
+    weakOffset: {x: 0.32, y: 0.9, z: 0}
+    marker: {r: 1, g: 0.19, b: 0.06, a: 1}
+  - title: "\u5C71\u95E8\u5B88\u5C06"
+    hp: 2000
+    damage: 38
+    posture: 410
+    speed: 1
+    range: 3.8
+    notice: 6
+    wind: 1.55
+    recovery: 2.2
+    power: 72
+    body: 1.55
+    slowTime: 3
+    weakDuration: 2
+    weakScale: 5
+    weakRadius: 0.19
+    onWhiff: 1
+    onStagger: 1
+    onHeavy: 1
+    onCast: 1
+    weakOffset: {x: 0.32, y: 0.9, z: 0}
+    marker: {r: 1, g: 0.19, b: 0.06, a: 1}
+  - title: "\u672F\u58EB"
+    hp: 540
+    damage: 16
+    posture: 120
+    speed: 1.45
+    range: 11
+    notice: 11
+    wind: 0.85
+    recovery: 1.75
+    power: 26
+    body: 1
+    slowTime: 3
+    weakDuration: 2
+    weakScale: 5
+    weakRadius: 0.19
+    onWhiff: 1
+    onStagger: 1
+    onHeavy: 1
+    onCast: 1
+    weakOffset: {x: 0.32, y: 0.9, z: 0}
+    marker: {r: 1, g: 0.19, b: 0.06, a: 1}

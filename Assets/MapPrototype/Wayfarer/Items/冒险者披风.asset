@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2fbe2da180b6b4aa69a8a877a401fe24, type: 3}
+  m_Name: "\u5192\u9669\u8005\u62AB\u98CE"
+  m_EditorClassIdentifier: Assembly-CSharp::ValeItem
+  title: "\u5192\u9669\u8005\u62AB\u98CE"
+  description: "\u7EE3\u7740\u91D1\u7EBF\u7684\u7D2B\u8272\u62AB\u98CE\uFF0C\u8D76\u8DEF\u65F6\u811A\u6B65\u66F4\u8F7B\u3002"
+  slot: 2
+  attack: 0
+  defense: 0
+  life: 0
+  icon: {fileID: -4819131517955198222, guid: d5c20736927924e9abd0450242a47def, type: 2}

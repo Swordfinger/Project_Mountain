@@ -1,0 +1,46 @@
+{
+  "sounds": [
+    {
+      "name": "tabby",
+      "want": "a short friendly cat sound",
+      "n": 2,
+      "sound": "cat/meow"
+    },
+    {
+      "name": "shiba",
+      "want": "small shiba dog bark",
+      "n": 2,
+      "sound": "dog/small"
+    },
+    {
+      "name": "fox",
+      "want": "a flash of sparkling fox magic",
+      "n": 2,
+      "sound": "sparkle/burst"
+    },
+    {
+      "name": "piglet",
+      "want": "happy piglet grunt",
+      "n": 2,
+      "sound": "pig/oink"
+    },
+    {
+      "name": "chest",
+      "want": "a wooden chest creaking open",
+      "n": 2,
+      "sound": "chest/open"
+    },
+    {
+      "name": "drawsteel",
+      "want": "katana sliding from its scabbard",
+      "n": 2,
+      "sound": "sword/draw"
+    },
+    {
+      "name": "cloak",
+      "want": "brief cloth flutter",
+      "n": 2,
+      "sound": "whoosh/cloth"
+    }
+  ]
+}

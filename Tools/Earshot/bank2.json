@@ -1,0 +1,53 @@
+{
+  "sounds": [
+    {
+      "name": "cleave",
+      "want": "a powerful heavy swing",
+      "n": 6,
+      "sound": "swing/heavy"
+    },
+    {
+      "name": "throw",
+      "want": "a thin blade swish",
+      "n": 6,
+      "sound": "swish/blade"
+    },
+    {
+      "name": "bolt",
+      "want": "magic spell cast",
+      "n": 6,
+      "sound": "magic/cast"
+    },
+    {
+      "name": "hit",
+      "want": "a punch landing",
+      "n": 6,
+      "sound": "hit/punch"
+    },
+    {
+      "name": "cast",
+      "want": "magic sparkles",
+      "n": 4,
+      "dur": 1.2,
+      "sound": "sparkle/magic"
+    },
+    {
+      "name": "guard",
+      "want": "a shield block",
+      "n": 4,
+      "sound": "shield/block"
+    },
+    {
+      "name": "critical",
+      "want": "a critical hit",
+      "n": 4,
+      "sound": "hit/crit"
+    },
+    {
+      "name": "stone",
+      "want": "a short boom",
+      "n": 3,
+      "sound": "boom/short"
+    }
+  ]
+}

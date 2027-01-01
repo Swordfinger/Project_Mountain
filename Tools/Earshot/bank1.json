@@ -1,0 +1,124 @@
+{
+  "sounds": [
+    {
+      "name": "cleave",
+      "want": "a deep heavy sword swing whoosh",
+      "n": 6,
+      "dur": 0.32
+    },
+    {
+      "name": "slash",
+      "want": "a short sharp sword whoosh",
+      "n": 6,
+      "dur": 0.18
+    },
+    {
+      "name": "throw",
+      "want": "a fast air swish",
+      "n": 6,
+      "dur": 0.13
+    },
+    {
+      "name": "bolt",
+      "want": "a short magic zap",
+      "n": 6,
+      "dur": 0.22
+    },
+    {
+      "name": "hit",
+      "want": "a hard punch impact",
+      "n": 6,
+      "dur": 0.16
+    },
+    {
+      "name": "stone",
+      "want": "a heavy explosive impact",
+      "n": 3,
+      "dur": 0.5
+    },
+    {
+      "name": "ice",
+      "want": "glass shattering",
+      "n": 3,
+      "dur": 0.49
+    },
+    {
+      "name": "ray",
+      "want": "an electric laser blast",
+      "n": 3,
+      "dur": 0.46
+    },
+    {
+      "name": "cast",
+      "want": "magic shimmer",
+      "n": 3,
+      "dur": 0.35
+    },
+    {
+      "name": "break",
+      "want": "a bright metallic clang",
+      "n": 4,
+      "dur": 0.38
+    },
+    {
+      "name": "guard",
+      "want": "a metal impact",
+      "n": 4,
+      "dur": 0.19
+    },
+    {
+      "name": "dodge",
+      "want": "a quick cloth swish",
+      "n": 6,
+      "dur": 0.21
+    },
+    {
+      "name": "step",
+      "want": "a footstep on stone",
+      "n": 8,
+      "dur": 0.15
+    },
+    {
+      "name": "wound",
+      "want": "a low body hit",
+      "n": 4,
+      "dur": 0.23
+    },
+    {
+      "name": "ready",
+      "want": "a tiny glass clink",
+      "n": 3,
+      "dur": 0.13
+    },
+    {
+      "name": "equip",
+      "want": "a metallic click",
+      "n": 3,
+      "dur": 0.12
+    },
+    {
+      "name": "open",
+      "want": "a soft short swoosh",
+      "n": 2,
+      "dur": 0.16
+    },
+    {
+      "name": "select",
+      "want": "a tiny soft tick",
+      "n": 3,
+      "dur": 0.06
+    },
+    {
+      "name": "block",
+      "want": "a hard wood knock",
+      "n": 4,
+      "dur": 0.13
+    },
+    {
+      "name": "fall",
+      "want": "a heavy thud",
+      "n": 3,
+      "dur": 0.41
+    }
+  ]
+}

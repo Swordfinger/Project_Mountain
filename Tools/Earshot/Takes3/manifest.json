@@ -1,0 +1,132 @@
+{
+ "theme": null,
+ "format": "wav",
+ "formats": [
+  "wav"
+ ],
+ "sounds": [
+  {
+   "name": "tell_1",
+   "file": "tell_1.wav",
+   "files": [
+    "tell_1.wav"
+   ],
+   "sound": "swish/blade",
+   "dur_s": 0.375,
+   "lufs_max": -19.2,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "tell_2",
+   "file": "tell_2.wav",
+   "files": [
+    "tell_2.wav"
+   ],
+   "sound": "swish/blade",
+   "dur_s": 0.368,
+   "lufs_max": -19.5,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "tell_3",
+   "file": "tell_3.wav",
+   "files": [
+    "tell_3.wav"
+   ],
+   "sound": "swish/blade",
+   "dur_s": 0.374,
+   "lufs_max": -19.2,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "graze_1",
+   "file": "graze_1.wav",
+   "files": [
+    "graze_1.wav"
+   ],
+   "sound": "sword/swing",
+   "dur_s": 0.479,
+   "lufs_max": -19.7,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 4,
+    "of": 5,
+    "recording": "recording 4 of 5"
+   }
+  },
+  {
+   "name": "graze_2",
+   "file": "graze_2.wav",
+   "files": [
+    "graze_2.wav"
+   ],
+   "sound": "sword/swing",
+   "dur_s": 0.486,
+   "lufs_max": -19.5,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 5,
+    "of": 5,
+    "recording": "recording 5 of 5"
+   }
+  },
+  {
+   "name": "graze_3",
+   "file": "graze_3.wav",
+   "files": [
+    "graze_3.wav"
+   ],
+   "sound": "sword/swing",
+   "dur_s": 0.401,
+   "lufs_max": -21.6,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 1,
+    "of": 5,
+    "recording": "recording 1 of 5"
+   }
+  },
+  {
+   "name": "shimmer_1",
+   "file": "shimmer_1.wav",
+   "files": [
+    "shimmer_1.wav"
+   ],
+   "sound": "magic/cast",
+   "dur_s": 1.698,
+   "lufs_max": -14.0,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "shimmer_2",
+   "file": "shimmer_2.wav",
+   "files": [
+    "shimmer_2.wav"
+   ],
+   "sound": "magic/cast",
+   "dur_s": 1.746,
+   "lufs_max": -14.0,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "shimmer_3",
+   "file": "shimmer_3.wav",
+   "files": [
+    "shimmer_3.wav"
+   ],
+   "sound": "magic/cast",
+   "dur_s": 1.843,
+   "lufs_max": -14.0,
+   "loop": false,
+   "ok": true
+  }
+ ]
+}

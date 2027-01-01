@@ -1,0 +1,215 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7e557fd4ffdda43d39af7e1258194858, type: 3}
+  m_Name: Katana
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponDefinition
+  index: 3
+  item: {fileID: 11400000, guid: 64c2b17a08c454bf5bda5d6248407938, type: 2}
+  held: {fileID: -2967562803085481956, guid: c9126e4eda35d44f0a47f0612f8f3107, type: 2}
+  sheath: {fileID: -6410643131640949675, guid: 43f65cf6783be411cb1676b40b2a8a5e, type: 2}
+  missile: {fileID: 0}
+  pickup: {fileID: 2896232316298952137, guid: f3f017ed3c96e4665bf74155b69d58eb, type: 3}
+  tint: {r: 0.42, g: 0.84, b: 1, a: 1}
+  attacks:
+  - title: "\u62D4\u5200\u6A2A\u65A9"
+    kind: 0
+    wind: 0.21
+    live: 0.14
+    end: 0.4
+    mp: 0
+    st: 12
+    reach: 2.65
+    arc: 124
+    delay: 0.1
+    step: 0
+    move: 0.35
+    knock: 0
+    posture: 26.099998
+    cd: 0
+    buffer: 0.72
+    speed: 19
+    spread: 0
+    weak: 1
+    damage: 45
+    count: 1
+    icon: {fileID: 0}
+  - title: "\u56DE\u8EAB\u659C\u65A9"
+    kind: 0
+    wind: 0.21
+    live: 0.14
+    end: 0.4
+    mp: 0
+    st: 12
+    reach: 2.65
+    arc: 124
+    delay: 0.1
+    step: 0
+    move: 0.35
+    knock: 0
+    posture: 31.9
+    cd: 0
+    buffer: 0.72
+    speed: 19
+    spread: 0
+    weak: 1
+    damage: 55
+    count: 1
+    icon: {fileID: 0}
+  - title: "\u8E0F\u6B65\u7EC8\u7ED3"
+    kind: 0
+    wind: 0.21
+    live: 0.14
+    end: 0.4
+    mp: 0
+    st: 12
+    reach: 2.65
+    arc: 124
+    delay: 0.1
+    step: 0.84
+    move: 0.35
+    knock: 0
+    posture: 37.7
+    cd: 0
+    buffer: 0.72
+    speed: 19
+    spread: 0
+    weak: 1
+    damage: 65
+    count: 1
+    icon: {fileID: 0}
+  skills:
+  - title: "\u5C45\u5408"
+    kind: 15
+    wind: 0.45
+    live: 0.16
+    end: 0.35
+    mp: 10
+    st: 0
+    reach: 4.1
+    arc: 142
+    delay: 0.1
+    step: 0.87
+    move: 0.18
+    knock: 0
+    posture: 78.299995
+    cd: 2.6
+    buffer: 0.72
+    speed: 19
+    spread: 0
+    weak: 1
+    damage: 135
+    count: 1
+    icon: {fileID: 8052699981020141441, guid: 6ffd914991d75457f8fbc558a0964196, type: 2}
+  - title: "\u9006\u5203"
+    kind: 16
+    wind: 0.07
+    live: 0.28
+    end: 0.35
+    mp: 8
+    st: 0
+    reach: 3.15
+    arc: 118
+    delay: 0.13
+    step: 0.3
+    move: 0.18
+    knock: 0
+    posture: 52.78
+    cd: 2
+    buffer: 0.72
+    speed: 19
+    spread: 0
+    weak: 1
+    damage: 91
+    count: 2
+    icon: {fileID: 5844838546500950726, guid: 5ce29ca1f2b7e4628b9b5e9136bb463d, type: 2}
+  - title: "\u6B8B\u6708"
+    kind: 17
+    wind: 0.2
+    live: 0.54
+    end: 0.35
+    mp: 22
+    st: 0
+    reach: 13
+    arc: 156
+    delay: 0.135
+    step: 0.25
+    move: 0.18
+    knock: 0
+    posture: 28.42
+    cd: 4.6
+    buffer: 0.72
+    speed: 15
+    spread: 0
+    weak: 1
+    damage: 49
+    count: 4
+    icon: {fileID: -4614069799565512948, guid: 4d79b4729e78f4de6ae8d1bf47f93c73, type: 2}
+  - title: "\u65E0\u5F71\u8FD4"
+    kind: 18
+    wind: 0.16
+    live: 0.16
+    end: 0.35
+    mp: 12
+    st: 0
+    reach: 3.35
+    arc: 170
+    delay: 0.1
+    step: 0.66
+    move: 0.18
+    knock: 0
+    posture: 70.18
+    cd: 3.1
+    buffer: 0.72
+    speed: 19
+    spread: 0
+    weak: 1
+    damage: 121
+    count: 1
+    icon: {fileID: -8684376406441885045, guid: 621e004d7f86b4a9cb8ac32cfd6a860d, type: 2}
+  alternate:
+    title: 
+    kind: 0
+    wind: 0
+    live: 0
+    end: 0
+    mp: 0
+    st: 0
+    reach: 0
+    arc: 0
+    delay: 0
+    step: 0
+    move: 0.22
+    knock: 0
+    posture: 0
+    cd: 0
+    buffer: 0.72
+    speed: 18
+    spread: 0
+    weak: 1
+    damage: 0
+    count: 1
+    icon: {fileID: 0}
+  facing: 48
+  blockCost: 0.93
+  guardSpeed: 0.3
+  turn: 900
+  roll: 1.35
+  rollLock: 1.02
+  start: 0.05
+  perfect: 0.1
+  immune: 0.15
+  counter: 0.45
+  release: 0.17
+  quick: 0.06
+  shieldOpen: 8
+  drain: 12
+  perDamage: 0.5

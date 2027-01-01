@@ -1,0 +1,229 @@
+{
+ "theme": null,
+ "format": "wav",
+ "formats": [
+  "wav"
+ ],
+ "sounds": [
+  {
+   "name": "tabby_1",
+   "file": "tabby_1.wav",
+   "files": [
+    "tabby_1.wav"
+   ],
+   "sound": "cat/meow",
+   "dur_s": 1.345,
+   "lufs_max": -14.4,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 5,
+    "of": 5,
+    "recording": "recording 5 of 5"
+   }
+  },
+  {
+   "name": "tabby_2",
+   "file": "tabby_2.wav",
+   "files": [
+    "tabby_2.wav"
+   ],
+   "sound": "cat/meow",
+   "dur_s": 1.565,
+   "lufs_max": -15.5,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 4,
+    "of": 5,
+    "recording": "recording 4 of 5"
+   }
+  },
+  {
+   "name": "shiba_1",
+   "file": "shiba_1.wav",
+   "files": [
+    "shiba_1.wav"
+   ],
+   "sound": "dog/small",
+   "dur_s": 0.579,
+   "lufs_max": -16.3,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 3,
+    "of": 4,
+    "recording": "recording 3 of 4"
+   }
+  },
+  {
+   "name": "shiba_2",
+   "file": "shiba_2.wav",
+   "files": [
+    "shiba_2.wav"
+   ],
+   "sound": "dog/small",
+   "dur_s": 0.516,
+   "lufs_max": -17.8,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 4,
+    "of": 4,
+    "recording": "recording 4 of 4"
+   }
+  },
+  {
+   "name": "fox_1",
+   "file": "fox_1.wav",
+   "files": [
+    "fox_1.wav"
+   ],
+   "sound": "sparkle/burst",
+   "dur_s": 0.787,
+   "lufs_max": -14.3,
+   "loop": false,
+   "ok": true,
+   "pitch": "C7"
+  },
+  {
+   "name": "fox_2",
+   "file": "fox_2.wav",
+   "files": [
+    "fox_2.wav"
+   ],
+   "sound": "sparkle/burst",
+   "dur_s": 0.686,
+   "lufs_max": -15.1,
+   "loop": false,
+   "ok": true,
+   "pitch": "C7"
+  },
+  {
+   "name": "piglet_1",
+   "file": "piglet_1.wav",
+   "files": [
+    "piglet_1.wav"
+   ],
+   "sound": "pig/oink",
+   "dur_s": 0.63,
+   "lufs_max": -14.4,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 2,
+    "of": 2,
+    "recording": "recording 2 of 2"
+   }
+  },
+  {
+   "name": "piglet_2",
+   "file": "piglet_2.wav",
+   "files": [
+    "piglet_2.wav"
+   ],
+   "sound": "pig/oink",
+   "dur_s": 0.357,
+   "lufs_max": -16.8,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 1,
+    "of": 2,
+    "recording": "recording 1 of 2"
+   }
+  },
+  {
+   "name": "chest_1",
+   "file": "chest_1.wav",
+   "files": [
+    "chest_1.wav"
+   ],
+   "sound": "chest/open",
+   "dur_s": 1.394,
+   "lufs_max": -16.1,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "chest_2",
+   "file": "chest_2.wav",
+   "files": [
+    "chest_2.wav"
+   ],
+   "sound": "chest/open",
+   "dur_s": 1.394,
+   "lufs_max": -17.1,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "drawsteel_1",
+   "file": "drawsteel_1.wav",
+   "files": [
+    "drawsteel_1.wav"
+   ],
+   "sound": "sword/draw",
+   "dur_s": 1.679,
+   "lufs_max": -14.0,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 2,
+    "of": 3,
+    "recording": "recording 2 of 3"
+   }
+  },
+  {
+   "name": "drawsteel_2",
+   "file": "drawsteel_2.wav",
+   "files": [
+    "drawsteel_2.wav"
+   ],
+   "sound": "sword/draw",
+   "dur_s": 0.921,
+   "lufs_max": -14.0,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 1,
+    "of": 3,
+    "recording": "recording 1 of 3"
+   }
+  },
+  {
+   "name": "cloak_1",
+   "file": "cloak_1.wav",
+   "files": [
+    "cloak_1.wav"
+   ],
+   "sound": "whoosh/cloth",
+   "dur_s": 0.397,
+   "lufs_max": -19.2,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 1,
+    "of": 1,
+    "recording": "recording 1 of 1"
+   }
+  },
+  {
+   "name": "cloak_2",
+   "file": "cloak_2.wav",
+   "files": [
+    "cloak_2.wav"
+   ],
+   "sound": "whoosh/cloth",
+   "dur_s": 0.39,
+   "lufs_max": -19.1,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 1,
+    "of": 1,
+    "recording": "recording 1 of 1"
+   }
+  }
+ ]
+}

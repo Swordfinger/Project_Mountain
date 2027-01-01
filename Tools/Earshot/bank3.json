@@ -1,0 +1,22 @@
+{
+  "sounds": [
+    {
+      "name": "tell",
+      "want": "short blade drawn from scabbard",
+      "n": 3,
+      "sound": "swish/blade"
+    },
+    {
+      "name": "graze",
+      "want": "a swift whoosh for a close dodge",
+      "n": 3,
+      "sound": "sword/swing"
+    },
+    {
+      "name": "shimmer",
+      "want": "crystalline energy building in a hand",
+      "n": 3,
+      "sound": "magic/cast"
+    }
+  ]
+}
